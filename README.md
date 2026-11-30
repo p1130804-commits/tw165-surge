@@ -8,5 +8,5 @@
 Surge 用法：
 
 ```
-DOMAIN-SET,https://raw.githubusercontent.com/p1130804-commits/tw165-surge/main/TW165_suffix.txt,REJECT
+DOMAIN-SET,https://raw.githubusercontent.com/p1130804-commits/tw165-surge/refs/heads/main/TW165_suffix.txt,REJECT
 ```
